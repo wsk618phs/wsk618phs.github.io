@@ -68,16 +68,6 @@ People
     </div>
   </div>
   <div class="lab-person">
-    <img src="/images/lab/jeonghyun_seo.jpg" alt="Jeonghyun Seo">
-    <div>
-      <div class="name">Jeonghyun Seo</div>
-      <div class="role">Integrated MS–PhD Student</div>
-      <div class="tags"><span class="tag">Scientific Organizations</span><span class="tag">Science of Science</span></div>
-      <div class="bio">Jeonghyun majored in Physics and developed an interest in scientific organizations and the behavior of scientists while working in laboratories. She analyzes competition and collaboration among scientists and explores ways to promote a better environment for cooperation.</div>
-      <div class="links"><a href="https://stp.kaist.ac.kr/masters_students">STP Profile</a></div>
-    </div>
-  </div>
-  <div class="lab-person">
     <img src="/images/lab/doah_kwak.jpg" alt="Doah Kwak">
     <div>
       <div class="name">Doah Kwak</div>
