@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Seokkyun's Homepage"
 title_separator          : "-"
 name                     : &name "Seokkyun Woo"
-description              : &description "personal description"
+description              : &description "Seokkyun Woo, Assistant Professor at KAIST STP. Science of science, AI and scientific work, S&T policy."
 url                      : https://wsk618phs.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "wsk618phs/wsk618phs.github.io" #academicpages.github.io
@@ -176,16 +176,16 @@ kramdown:
 # Collections
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
