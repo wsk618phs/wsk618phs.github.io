@@ -58,16 +58,6 @@ People
     </div>
   </div>
   <div class="lab-person">
-    <img src="/images/lab/seungchan_choi.png" alt="SeungChan Choi">
-    <div>
-      <div class="name">SeungChan Choi</div>
-      <div class="role">PhD Student</div>
-      <div class="tags"><span class="tag">Social Infrastructure</span><span class="tag">Geopolitics</span><span class="tag">Network Development</span></div>
-      <div class="bio">SeungChan aims to understand social infrastructure as a new artificial geopolitical element, with a focus on network and communication infrastructure — including the history of the Internet's development in Korea — and the roles that companies and states play in building it.</div>
-      <div class="links"><a href="https://stp.kaist.ac.kr/ph_d_students">STP Profile</a></div>
-    </div>
-  </div>
-  <div class="lab-person">
     <img src="/images/lab/doah_kwak.jpg" alt="Doah Kwak">
     <div>
       <div class="name">Doah Kwak</div>
